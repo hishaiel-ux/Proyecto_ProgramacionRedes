@@ -1,0 +1,35 @@
+{
+  "AP": {
+    "Tipo_conexion": ["Cableada", "Inalambrica"],
+    "Protocolos": ["WiFi", "Ethernet"],
+    "Interfaces": 5,
+    "Tipo_interfaces": ["Consola", "Ethernet"],
+    "Marca": "Cisco",
+    "Modelo": "YINV_2389",
+    "Comp_frecuencias": [5, 2.4],
+    "Comp_MIMO": false,
+    "Max_usuarios": 30,
+    "Velocidad_mbps": 2400
+  },
+  "Switch": {
+    "Tipo_conexion": ["Cableada"],
+    "Protocolos": ["Ethernet"],
+    "Interfaces": 25,
+    "Tipo_interfaces": ["Consola", "Ethernet"],
+    "Marca": "Cisco",
+    "Modelo": "IAOFD_23213",
+    "PoE": true,
+    "Comp_MIMO": false,
+    "Max_usuarios": 30
+  },
+  "Router": {
+    "Tipo_conexion": ["Cableada"],
+    "Protocolos": ["IP", "BGP", "OSPF"],
+    "Interfaces": 8,
+    "Tipo_interfaces": ["Consola", "GigabitEthernet"],
+    "Marca": "Cisco",
+    "Modelo": "ISR_4331",
+    "PoE": false,
+    "Max_usuarios": 100
+  }
+}

@@ -1,0 +1,20 @@
+import threading
+import time
+import random
+
+def alerta (numero):
+    print("revisando estatus")
+    time.sleep(numero)
+    print(f"alerta{numero}")
+
+hilos = []
+
+for i in range (1,6) :
+    tiempo_alerta = random.randint(1,10 )
+    hilo = threading.Thread (target=alerta, args=(tiempo_alerta,))    
+    hilos.append(hilo) 
+    hilo.start()
+for h in hilos:
+    h.join()
+print ("fin")
+

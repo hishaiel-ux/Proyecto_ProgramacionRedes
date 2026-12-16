@@ -1,0 +1,146 @@
+[2026-12-04 08:38:14] ALTA cliente01 (192.168.56.11) 4 servicios
+[2026-12-04 08:38:25] ALTA cliente02 (192.168.56.12) 4 servicios
+[2026-12-04 08:39:22] ALTA cliente03 (192.168.56.13) 4 servicios
+[2026-12-04 08:39:39] RECHAZADO falso0 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso1 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso3 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso5 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso2 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso4 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso7 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso9 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso6 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO falso8 (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] RECHAZADO anfitrion (192.168.56.1) IP fuera de rango
+[2026-12-04 08:39:39] ERROR - (192.168.56.1) mensaje que no es JSON
+[2026-12-04 08:39:39] ERROR - (192.168.56.1) desconexión a mitad del mensaje
+[2026-12-04 08:39:39] ERROR - (192.168.56.1) mensaje que no es JSON
+[2026-12-04 08:40:19] DESCONECTADO cliente02 (192.168.56.12) ping=True tcp=True
+[2026-12-04 08:40:19] CAIDO cliente03 (192.168.56.13) ping=False tcp=False
+[2026-12-04 08:40:20] ESPERA - (192.168.56.12) restan 28 s
+[2026-12-04 08:40:30] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 08:40:40] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 08:40:50] RECUPERADO cliente02 (192.168.56.12) antes estaba DESCONECTADO
+[2026-12-04 08:41:09] RECUPERADO cliente03 (192.168.56.13) antes estaba CAIDO
+[2026-12-04 11:18:36] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-04 11:18:38] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-04 11:18:39] CAIDO cliente03 (192.168.56.13) ping=False tcp=False
+[2026-12-04 11:18:39] CAIDO cliente01 (192.168.56.11) ping=False tcp=False
+[2026-12-04 11:18:39] CAIDO cliente02 (192.168.56.12) ping=False tcp=False
+[2026-12-04 11:18:42] RECUPERADO cliente01 (192.168.56.11) antes estaba CAIDO
+[2026-12-04 11:18:46] RECUPERADO cliente03 (192.168.56.13) antes estaba CAIDO
+[2026-12-04 11:18:48] RECUPERADO cliente02 (192.168.56.12) antes estaba CAIDO
+[2026-12-04 15:59:02] RECHAZADO cliente01 (192.168.56.1) IP fuera de rango
+[2026-12-04 15:59:02] DESCONECTADO cliente01 (192.168.56.11) ping=False tcp=True
+[2026-12-04 15:59:03] CAIDO cliente03 (192.168.56.13) ping=False tcp=False
+[2026-12-04 15:59:03] CAIDO cliente02 (192.168.56.12) ping=False tcp=False
+[2026-12-04 15:59:06] RECUPERADO cliente02 (192.168.56.12) antes estaba CAIDO
+[2026-12-04 15:59:06] RECUPERADO cliente03 (192.168.56.13) antes estaba CAIDO
+[2026-12-04 15:59:12] ESPERA - (192.168.56.11) restan 20 s
+[2026-12-04 15:59:22] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 15:59:32] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 15:59:42] RECUPERADO cliente01 (192.168.56.11) antes estaba DESCONECTADO
+[2026-12-04 16:48:50] RECHAZADO cliente01 (192.168.56.1) IP fuera de rango
+[2026-12-04 16:48:54] CAIDO cliente01 (192.168.56.11) ping=False tcp=False
+[2026-12-04 16:48:54] CAIDO cliente02 (192.168.56.12) ping=False tcp=False
+[2026-12-04 16:48:54] CAIDO cliente03 (192.168.56.13) ping=False tcp=False
+[2026-12-04 16:48:54] RECUPERADO cliente02 (192.168.56.12) antes estaba CAIDO
+[2026-12-04 16:48:55] RECUPERADO cliente03 (192.168.56.13) antes estaba CAIDO
+[2026-12-04 16:49:00] RECUPERADO cliente01 (192.168.56.11) antes estaba CAIDO
+[2026-12-04 17:32:53] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-04 17:32:54] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-04 17:32:57] DESCONECTADO cliente01 (192.168.56.11) ping=False tcp=True
+[2026-12-04 17:32:57] DESCONECTADO cliente02 (192.168.56.12) ping=False tcp=True
+[2026-12-04 17:32:57] DESCONECTADO cliente03 (192.168.56.13) ping=False tcp=True
+[2026-12-04 17:32:59] ESPERA - (192.168.56.11) restan 28 s
+[2026-12-04 17:33:03] ESPERA - (192.168.56.12) restan 24 s
+[2026-12-04 17:33:04] ESPERA - (192.168.56.13) restan 23 s
+[2026-12-04 17:33:09] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 17:33:13] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 17:33:14] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 17:33:19] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 17:33:23] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 17:33:24] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 17:33:29] RECUPERADO cliente01 (192.168.56.11) antes estaba DESCONECTADO
+[2026-12-04 17:33:33] RECUPERADO cliente02 (192.168.56.12) antes estaba DESCONECTADO
+[2026-12-04 17:33:34] RECUPERADO cliente03 (192.168.56.13) antes estaba DESCONECTADO
+[2026-12-04 18:16:16] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-04 18:16:17] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-04 18:16:21] DESCONECTADO cliente01 (192.168.56.11) ping=False tcp=True
+[2026-12-04 18:16:21] DESCONECTADO cliente03 (192.168.56.13) ping=False tcp=True
+[2026-12-04 18:16:21] DESCONECTADO cliente02 (192.168.56.12) ping=False tcp=True
+[2026-12-04 18:16:23] ESPERA - (192.168.56.11) restan 28 s
+[2026-12-04 18:16:26] ESPERA - (192.168.56.12) restan 24 s
+[2026-12-04 18:16:27] ESPERA - (192.168.56.13) restan 23 s
+[2026-12-04 18:16:33] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 18:16:36] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 18:16:37] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 18:16:43] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 18:16:46] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 18:16:47] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 18:16:53] RECUPERADO cliente01 (192.168.56.11) antes estaba DESCONECTADO
+[2026-12-04 18:16:56] RECUPERADO cliente02 (192.168.56.12) antes estaba DESCONECTADO
+[2026-12-04 18:16:57] RECUPERADO cliente03 (192.168.56.13) antes estaba DESCONECTADO
+[2026-12-04 18:38:01] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-04 18:38:02] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-04 18:38:05] DESCONECTADO cliente02 (192.168.56.12) ping=False tcp=True
+[2026-12-04 18:38:05] DESCONECTADO cliente01 (192.168.56.11) ping=False tcp=True
+[2026-12-04 18:38:05] DESCONECTADO cliente03 (192.168.56.13) ping=False tcp=True
+[2026-12-04 18:38:08] ESPERA - (192.168.56.11) restan 27 s
+[2026-12-04 18:38:11] ESPERA - (192.168.56.12) restan 23 s
+[2026-12-04 18:38:12] ESPERA - (192.168.56.13) restan 23 s
+[2026-12-04 18:38:18] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 18:38:21] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 18:38:22] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 18:38:28] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 18:38:31] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 18:38:32] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 18:38:38] RECUPERADO cliente01 (192.168.56.11) antes estaba DESCONECTADO
+[2026-12-04 18:38:41] RECUPERADO cliente02 (192.168.56.12) antes estaba DESCONECTADO
+[2026-12-04 18:38:42] RECUPERADO cliente03 (192.168.56.13) antes estaba DESCONECTADO
+[2026-12-04 19:39:26] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-04 19:39:26] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-04 19:39:28] DESCONECTADO cliente03 (192.168.56.13) ping=False tcp=True
+[2026-12-04 19:39:28] DESCONECTADO cliente02 (192.168.56.12) ping=False tcp=True
+[2026-12-04 19:39:28] DESCONECTADO cliente01 (192.168.56.11) ping=False tcp=True
+[2026-12-04 19:39:32] ESPERA - (192.168.56.11) restan 25 s
+[2026-12-04 19:39:36] ESPERA - (192.168.56.12) restan 22 s
+[2026-12-04 19:39:36] ESPERA - (192.168.56.13) restan 21 s
+[2026-12-04 19:39:42] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 19:39:46] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 19:39:46] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 19:39:52] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-04 19:39:56] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-04 19:39:56] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-04 19:40:02] RECUPERADO cliente01 (192.168.56.11) antes estaba DESCONECTADO
+[2026-12-04 19:40:06] RECUPERADO cliente02 (192.168.56.12) antes estaba DESCONECTADO
+[2026-12-04 19:40:07] RECUPERADO cliente03 (192.168.56.13) antes estaba DESCONECTADO
+[2026-12-04 19:59:40] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-04 19:59:41] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-04 19:59:43] CAIDO cliente01 (192.168.56.11) ping=False tcp=False
+[2026-12-04 19:59:43] CAIDO cliente02 (192.168.56.12) ping=False tcp=False
+[2026-12-04 19:59:43] CAIDO cliente03 (192.168.56.13) ping=False tcp=False
+[2026-12-04 19:59:47] RECUPERADO cliente01 (192.168.56.11) antes estaba CAIDO
+[2026-12-04 19:59:50] RECUPERADO cliente02 (192.168.56.12) antes estaba CAIDO
+[2026-12-04 19:59:51] RECUPERADO cliente03 (192.168.56.13) antes estaba CAIDO
+[2026-12-05 23:06:47] RECHAZADO cliente01 (192.168.56.1) IP fuera de rango
+[2026-12-05 23:06:51] RECHAZADO cliente02 (192.168.56.1) IP fuera de rango
+[2026-12-05 23:06:52] RECHAZADO cliente03 (192.168.56.1) IP fuera de rango
+[2026-12-05 23:06:52] DESCONECTADO cliente01 (192.168.56.11) ping=False tcp=True
+[2026-12-05 23:06:52] DESCONECTADO cliente03 (192.168.56.13) ping=False tcp=True
+[2026-12-05 23:06:52] DESCONECTADO cliente02 (192.168.56.12) ping=False tcp=True
+[2026-12-05 23:06:57] ESPERA - (192.168.56.11) restan 24 s
+[2026-12-05 23:07:01] ESPERA - (192.168.56.12) restan 21 s
+[2026-12-05 23:07:02] ESPERA - (192.168.56.13) restan 20 s
+[2026-12-05 23:07:07] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-05 23:07:11] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-05 23:07:12] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-05 23:07:17] RECHAZADO - (192.168.56.11) sigue en tiempo de espera
+[2026-12-05 23:07:21] RECHAZADO - (192.168.56.12) sigue en tiempo de espera
+[2026-12-05 23:07:22] RECHAZADO - (192.168.56.13) sigue en tiempo de espera
+[2026-12-05 23:07:27] RECUPERADO cliente01 (192.168.56.11) antes estaba DESCONECTADO
+[2026-12-05 23:07:31] RECUPERADO cliente02 (192.168.56.12) antes estaba DESCONECTADO
+[2026-12-05 23:07:32] RECUPERADO cliente03 (192.168.56.13) antes estaba DESCONECTADO
+[2026-12-13 20:59:29] ALTA cliente01 (192.168.56.11) 4 servicios
+[2026-12-13 20:59:35] ALTA cliente03 (192.168.56.13) 4 servicios
+[2026-12-13 20:59:36] ALTA cliente02 (192.168.56.12) 4 servicios

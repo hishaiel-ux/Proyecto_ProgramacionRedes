@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+monitor_red/datos/
+vms/*.iso
+monitor_red/maquinas.json
+monitor_red/eventos.log
+
+# Volcado de conversación de diseño (no se publica)
+conversacion.txt
+
+# Borradores del documento; solo se versiona Proyecto_Integrador_Progredes.odt
+Proyecto_Integrador_Progredes_borrador.odt
+Proyecto_Integrador_Progredes_antes_panel.odt
+Proyecto_Integrador_Progredes1.0.odt

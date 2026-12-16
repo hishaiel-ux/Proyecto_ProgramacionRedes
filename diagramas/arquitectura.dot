@@ -1,0 +1,48 @@
+digraph G {
+  graph [rankdir=TB, fontname="DejaVu Sans", fontsize=12, nodesep=0.3, ranksep=0.45, bgcolor="white", pad=0.15, newrank=true];
+  node  [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, fillcolor="#F4F6F8", color="#5B6470", margin="0.12,0.06"];
+  edge  [fontname="DejaVu Sans", fontsize=10, color="#374151"];
+
+  subgraph cluster_red {
+    label="Segmento de red 192.168.56.0/24 (red solo-anfitrión de VirtualBox, direcciones estáticas)"; labelloc=t; style="dashed"; color="#5B6470"; fontcolor="#1F2937";
+
+    subgraph cluster_agentes {
+      label="Máquinas virtuales Debian 13 · rango autorizado 192.168.56.11 – 192.168.56.30"; style="rounded"; color="#9CA3AF";
+      a1 [label="agente.py · cliente01\n192.168.56.11\nApache (80)"];
+      a2 [label="agente.py · cliente02\n192.168.56.12\nvsftpd (21)"];
+      a3 [label="agente.py · cliente03\n192.168.56.13\nMariaDB (3306)"];
+      {rank=same; a1; a2; a3}
+    }
+
+    subgraph cluster_srv {
+      label="Servidor central · equipo anfitrión 192.168.56.1"; style="rounded"; color="#1F4E79"; fontcolor="#1F4E79";
+      rx  [label="atender_agente()\n:9000 · un hilo por conexión", fillcolor="#DBEAFE"];
+      val [label="Validación\nespera 30 s · JSON · rango IP", fillcolor="#DBEAFE"];
+      reg [label="maquinas · penalizaciones\n(diccionarios + Lock)", fillcolor="#DBEAFE"];
+      mon [label="Monitor (cada 5 s) · ping + TCP\nDESCONECTADO o CAIDO", fillcolor="#FEF3C7"];
+      alm [label="maquinas.json", shape=cylinder, fillcolor="#FFFFFF"];
+      bit [label="eventos.log\n(bitácora)", shape=cylinder, fillcolor="#FFFFFF"];
+      api [label="API REST (Flask) :5000\nhilo api.py", fillcolor="#DCFCE7"];
+      {rank=same; rx; val}
+      {rank=same; alm; reg; mon}
+      {rank=same; api; bit}
+    }
+  }
+  tab [label="Panel del administrador · tabla.py\nttkbootstrap + requests (programa aparte)", fillcolor="#DCFCE7"];
+  adm [label="Navegador u otro programa\nde la red", style="filled", fillcolor="#FFFFFF"];
+  {rank=same; tab; adm}
+
+  a1 -> rx [label=" REPORTE (JSON + \\n)\n cada 10 s"];
+  a2 -> rx; a3 -> rx;
+  a1 -> a2 -> a3 [style=invis];
+  rx -> val [label="línea JSON"];
+  val -> rx [label="OK / ERROR / ESPERA", style=dashed];
+  val -> reg [label=" actualiza"];
+  reg -> alm [label="guarda"];
+  mon -> reg [label="estado"];
+  a3 -> mon [label=" ping / TCP si\n deja de reportar", style=dashed, dir=back, constraint=false];
+  mon -> bit [label=" eventos"];
+  reg -> api [label=" consulta", dir=back];
+  api -> tab [label=" GET /api/maquinas y /api/eventos\n cada 2 s (HTTP, JSON)", dir=both];
+  api -> adm [label=" GET /api/…", dir=both];
+}

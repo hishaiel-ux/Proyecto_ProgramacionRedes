@@ -1,0 +1,8 @@
+ip = "192.168.1.1"
+ip2 = "192.168.1.2"
+
+print("ping de ", ip, "a ", ip2)
+
+puerto = 433
+
+print(f"https://{ip}:{puerto}")

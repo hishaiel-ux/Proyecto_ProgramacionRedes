@@ -1,0 +1,10 @@
+numero = int (input("Numero: "))
+x=0
+raiz=0
+while True:
+    x=x+0.0000000000000001
+    raiz=x*x
+    print(x)
+    if raiz >= numero:
+        print (x)
+        break
